@@ -1,1 +1,1 @@
-Welcome to the IngSw2 wiki!
+Wiki progetto di Ingengeria del Software 2
