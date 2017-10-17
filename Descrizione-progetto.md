@@ -4,13 +4,10 @@ Topic: Bots+UI to assist students  (API: API.AI or similar)
 ## Visione
 ### Mockups
 #### Sito
-**Desktop:**
 
-![](https://lh5.googleusercontent.com/7spxdG_n4jHZhMkEAhGzcBpd36iZ1W-esWEnlLM5aZnluG3vpA0OSC6PiQLOwOOjGAMqtRgnD-O8z5c=w1366-h665)
+[Desktop site mockup](https://drive.google.com/open?id=0B5dyeCuM8NSSZG5aLUc4YzRpS0U)
 
-**Mobile:**
-
-![](https://lh4.googleusercontent.com/38MOHwu6HHq6I_0DgvrE1I6nZSy4qSY-rFP6ksDzKjrZdUrbLEa1JEJGDDPiKIMF0acS3Lf0xoJ5DgM=w1366-h665)
+[Mobile site mockup](https://drive.google.com/open?id=0B5dyeCuM8NSSTEZkVWhkR0ljRE0)
 
 #### Telegram bot
 [Video](https://drive.google.com/file/d/0B5dyeCuM8NSSOVlXMnV6eElDcmc/view?usp=sharing)
