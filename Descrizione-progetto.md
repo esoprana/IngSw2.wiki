@@ -4,11 +4,12 @@ Topic: Bots+UI to assist students  (API: API.AI or similar)
 ## Visione
 ### Mockups
 #### Sito
-**Desktop:** ![](https://drive.google.com/file/d/0B5dyeCuM8NSSZG5aLUc4YzRpS0U/view?usp=sharing)
-**Mobile:** ![](https://drive.google.com/file/d/0B5dyeCuM8NSSTEZkVWhkR0ljRE0/view?usp=sharing)
+![Desktop](https://drive.google.com/file/d/0B5dyeCuM8NSSZG5aLUc4YzRpS0U/view?usp=sharing)
+
+![Mobile](https://drive.google.com/file/d/0B5dyeCuM8NSSTEZkVWhkR0ljRE0/view?usp=sharing)
 
 #### Telegram bot
-![](https://drive.google.com/file/d/0B5dyeCuM8NSSLUc4eHJ5dl9fdWc/view?usp=sharing)
+![Esempio telegram bot](https://drive.google.com/file/d/0B5dyeCuM8NSSLUc4eHJ5dl9fdWc/view?usp=sharing)
 
 ### Scopo
 Spesso le informazioni riguardanti avvisi, orari, eventi riguardanti l'università sono spesso divise tra loro e raggruppate non per corso ma per dipartimento. A causa di questo è necessario guardare più risorse e spesso le informazioni lette non sono rilevanti al proprio corso. Lo scopo di questo progetto è creare un bot e un sito che aggregano queste informazioni e le filtrano allo scopo di avere un unico punto dove ottenere tutte le informazioni già filtrate in base al corso seguito.
