@@ -1,12 +1,14 @@
-# Progetto Ingeggneria del software 2
+# Progetto Ingegneria del software 2
 Topic: Bots+UI to assist students  (API: API.AI or similar)
 
 ## Visione
 ### Mockups
 #### Sito
+**Desktop:** ![](https://drive.google.com/file/d/0B5dyeCuM8NSSZG5aLUc4YzRpS0U/view?usp=sharing)
+**Mobile:** ![](https://drive.google.com/file/d/0B5dyeCuM8NSSTEZkVWhkR0ljRE0/view?usp=sharing)
 
 #### Telegram bot
-
+![](https://drive.google.com/file/d/0B5dyeCuM8NSSLUc4eHJ5dl9fdWc/view?usp=sharing)
 
 ### Scopo
 Spesso le informazioni riguardanti avvisi, orari, eventi riguardanti l'università sono spesso divise tra loro e raggruppate non per corso ma per dipartimento. A causa di questo è necessario guardare più risorse e spesso le informazioni lette non sono rilevanti al proprio corso. Lo scopo di questo progetto è creare un bot e un sito che aggregano queste informazioni e le filtrano allo scopo di avere un unico punto dove ottenere tutte le informazioni già filtrate in base al corso seguito.
@@ -81,6 +83,7 @@ Procedimento:
 Possono essere richieste esplicitamente informazioni sull'orario e sugli esami/sessioni senza la possibilità di aggiungere o rimuovere corsi.
 
 _User story 1_
+
 Procedimento:
 1. L'utente apre la chat con il bot facendo partire la conversazione
 2. Il bot richiede il dipartimento di appartenenza
@@ -93,12 +96,14 @@ Procedimento:
 Visualizzate informazioni su orario, esami/sessioni, avvisi e eventi sia sotto richiesta esplicita, sia a causa di un cambiamento nella pagina da cui il bot ricava le informazioni.  
 
 _User story 2_
+
 Procedimento:
 1. L'utente chiede di rimuovere/aggiungere un corso/materia
 2. Il bot chiede quale corso e successivamente la rimuove/aggiunge dalla/alla lista di corsi seguiti dall'utente
 3. Alla prossima richiesta dall'utente non verranno visualizzate/verranno visualizzate informazioni riguardanti il corso rimosso/aggiunto
 
 _User story 3_
+
 Procedimento:
 1. Avviene un cambiamento rilevante nella pagina degli avvisi/eventi
 2. L'utente viene informato del cambiamento
