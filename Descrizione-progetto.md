@@ -1,6 +1,9 @@
 # Progetto Ingegneria del software 2
 Topic: Bots+UI to assist students  (API: API.AI or similar)
 
+## Links
+[Waffle](https://waffle.io/esoprana/IngSw2)
+
 ## Visione
 ### Mockups
 #### Sito
