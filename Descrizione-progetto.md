@@ -1,10 +1,12 @@
 # Progetto Ingegneria del software 2
 Topic: Bots+UI to assist students  (API: API.AI or similar)
 
-## Links
-[Waffle](https://waffle.io/esoprana/IngSw2)
+[![Waffle.io - Columns and their card count](https://badge.waffle.io/esoprana/IngSw2.svg?columns=all)](https://waffle.io/esoprana/IngSw2)
 
 ## Visione
+### Scopo
+Spesso le informazioni riguardanti avvisi, orari, eventi riguardanti l'università sono divise tra loro e raggruppate non per corso ma per dipartimento. A causa di questo è necessario guardare più risorse e spesso le informazioni lette non sono rilevanti al proprio corso. Lo scopo di questo progetto è creare un bot e un sito che aggregano queste informazioni e le filtrano per ottenere un unico punto dove ottenere tutte le informazioni già filtrate in base al corso seguito.
+
 ### Mockups
 #### Sito
 
@@ -14,9 +16,6 @@ Topic: Bots+UI to assist students  (API: API.AI or similar)
 
 #### Telegram bot
 [Video](https://drive.google.com/file/d/0B5dyeCuM8NSSOVlXMnV6eElDcmc/view?usp=sharing)
-
-### Scopo
-Spesso le informazioni riguardanti avvisi, orari, eventi riguardanti l'università sono divise tra loro e raggruppate non per corso ma per dipartimento. A causa di questo è necessario guardare più risorse e spesso le informazioni lette non sono rilevanti al proprio corso. Lo scopo di questo progetto è creare un bot e un sito che aggregano queste informazioni e le filtrano per ottenere un unico punto dove ottenere tutte le informazioni già filtrate in base al corso seguito.
 
 ### Content for final demo
 #### Sito
